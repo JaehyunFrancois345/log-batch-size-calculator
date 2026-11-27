@@ -1,6 +1,6 @@
 {
   "name": "log-batch-size-calculator",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Measures UTF-8 byte size of log entries for byte-budget batching.",
   "type": "module",
   "main": "src/index.js",
